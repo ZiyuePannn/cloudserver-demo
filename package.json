@@ -1,0 +1,13 @@
+{
+  "name": "vercel-demo",
+  "version": "1.0.0",
+  "description": "CloudServer Demo - 学习云服务器部署流程",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["demo", "vercel", "cloud-deploy"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
